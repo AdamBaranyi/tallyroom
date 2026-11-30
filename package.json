@@ -43,7 +43,7 @@
     "@playwright/test": "1.65.1",
     "@tallyroom/contracts": "workspace:*",
     "@tallyroom/db": "workspace:*",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "@types/node": "26.6.6",
     "drizzle-orm": "0.45.4",
     "eslint": "10.15.0",
@@ -54,8 +54,8 @@
     "playwright": "1.65.1",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.2",
-    "vitest": "5.1.0"
+    "typescript-eslint": "8.73.0",
+    "vitest": "5.1.1"
   },
   "overrides": {
     "body-parser": "2.4.0",
